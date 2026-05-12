@@ -1,2 +1,7 @@
-# demo-estudio-juridico-dr-nestor-h-jerez-y-aso
-Demo web para Estudio Juridico Dr.Nestor H.Jerez y Asociados — diseñada por eterlab.
+# Estudio Juridico Dr.Nestor H.Jerez y Asociados
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
